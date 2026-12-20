@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iot-sensor-analytics"
+version = "1.0.0"
+description = "Stdlib-only IoT sensor fleet analytics: registry, ingestion, statistics, anomaly detection, alerts, reporting, CLI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar — AI Engineer" }]
+dependencies = []
+
+[project.scripts]
+iot-analytics = "iot_analytics.cli:main"
+
+[tool.setuptools]
+packages = ["iot_analytics"]
