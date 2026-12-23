@@ -12,7 +12,7 @@ No third-party packages. No network access required. Python 3.10+.
 ## Quick start
 
 ```bash
-cd project27-iot-sensor-analytics
+cd iot-sensor-analytics
 python -m iot_analytics demo
 ```
 
